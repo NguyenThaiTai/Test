@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Frontend/LoginView.qml</file>
+    </qresource>
+</RCC>
